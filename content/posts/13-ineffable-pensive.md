@@ -7,7 +7,7 @@ tags:
   - Growing
   - Ineffable
 category: "Growing"
-cover: "https://bee-reg-ab.imagency.cn/mr/202612/05/6b136f11be893.jpg"
+cover: "https://bee-reg-ab.imagency.cn/mr/202612/05/6b136fb92bfc1.jpg"
 ---
 
 小时候看电影，最受不了的就是那种拧巴。
