@@ -1,0 +1,5886 @@
+{
+  "mode": "verify-after",
+  "generatedAt": "2026-12-19T06:07:33.488Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "records": [
+    {
+      "id": "no-toc@1440",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "viewport-no-toc-1440.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1440, clientWidth=1440"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":272,\"right\":1168,\"width\":896,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "宽屏无目录正文 850–950px",
+          "pass": true,
+          "detail": "width=896"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1440,
+        "docScrollWidth": 1440
+      },
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 3077,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 272,
+          "left": 272,
+          "right": 1168,
+          "top": 113,
+          "width": 896,
+          "height": 2461.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "896px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 272,
+          "right": 1168,
+          "width": 896
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 248,
+          "left": 248,
+          "right": 1192,
+          "top": 65,
+          "width": 944,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "944px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "248px",
+          "marginRight": "248px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1440,
+          "top": 65,
+          "width": 1440,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1440px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 248,
+            "left": 248,
+            "right": 1192,
+            "top": 65,
+            "width": 944,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "944px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "248px",
+            "marginRight": "248px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1440,
+            "top": 65,
+            "width": 1440,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1440px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1440,
+            "top": 65,
+            "width": 1440,
+            "height": 2557.7,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1440px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 272,
+            "right": 1168,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "title": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "summary": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "authorBlock": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "tags": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "prose": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=1080&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@1440",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "viewport-with-toc-1440.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1440, clientWidth=1440"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":178,\"right\":1010,\"width\":832,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "正文宽度落入目标区间",
+          "pass": true,
+          "detail": "width=832, target=800-850"
+        },
+        {
+          "label": "大屏显示目录",
+          "pass": true,
+          "detail": "toc.visible=true, width=1440"
+        },
+        {
+          "label": "双栏 Grid 生效且列宽为 832px + 208px",
+          "pass": true,
+          "detail": "display=grid, columns=832px 208px"
+        },
+        {
+          "label": "目录宽度 190–220px",
+          "pass": true,
+          "detail": "aside.width=208"
+        },
+        {
+          "label": "栏间距 40–48px",
+          "pass": true,
+          "detail": "tocGap=44, columnGap=44px"
+        },
+        {
+          "label": "点击目录链接后 hash 正确",
+          "pass": true,
+          "detail": "hash=2-身份原则把标识和主键分开, expected=2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "点击目录后目标标题未被粘性导航遮挡",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":95.72,\"bottom\":129.7,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "点击目录后目标项高亮",
+          "pass": true,
+          "detail": "active=#2-身份原则把标识和主键分开, expected=#2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "目录保持 sticky 吸顶",
+          "pass": true,
+          "detail": "position=sticky, navTop=96"
+        },
+        {
+          "label": "滚动后目录激活项跟随",
+          "pass": true,
+          "detail": "active=细节二：报废设备仍保留序号归属, expected=细节二：报废设备仍保留序号归属"
+        },
+        {
+          "label": "目录内部滚动容器仍可用",
+          "pass": true,
+          "detail": "overflow-y=auto, scrollHeight=919, clientHeight=788"
+        },
+        {
+          "label": "滚到末节时末项高亮且仍在目录可见区",
+          "pass": true,
+          "detail": "{\"activeHref\":\"#9-复盘业务标识什么时候可以做唯一键\",\"activeText\":\"9. 复盘：业务标识什么时候可以做唯一键\",\"activeVisibleInNav\":true,\"navTop\":96,\"navScrollTop\":131,\"navScrollHeight\":919,\"navClientHeight\":788,\"navOverflowY\":\"auto\",\"position\":\"sticky\",\"hash\":\"2-身份原则把标识和主键分开\",\"scrollY\":12141}"
+        },
+        {
+          "label": "长目录激活末项后自动滚入可见区",
+          "pass": true,
+          "detail": "scrollTop=131"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1440,
+        "docScrollWidth": 1440
+      },
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 14460,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 178,
+          "left": 178,
+          "right": 1010,
+          "top": 113,
+          "width": 832,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "832px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": -126,
+        "groupBounds": {
+          "left": 178,
+          "right": 1262,
+          "width": 1084
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 154,
+          "left": 154,
+          "right": 1286,
+          "top": 65,
+          "width": 1132,
+          "height": 13940.52,
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "1132px",
+          "minWidth": "0px",
+          "widthStyle": "1132px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "154px",
+          "marginRight": "154px",
+          "gridTemplateColumns": "832px 208px",
+          "columnGap": "44px",
+          "justifyContent": "center",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1440,
+          "top": 65,
+          "width": 1440,
+          "height": 13940.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1440px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 154,
+            "left": 154,
+            "right": 1286,
+            "top": 65,
+            "width": 1132,
+            "height": 13940.52,
+            "display": "grid",
+            "position": "static",
+            "maxWidth": "1132px",
+            "minWidth": "0px",
+            "widthStyle": "1132px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "154px",
+            "marginRight": "154px",
+            "gridTemplateColumns": "832px 208px",
+            "columnGap": "44px",
+            "justifyContent": "center",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1440,
+            "top": 65,
+            "width": 1440,
+            "height": 13940.52,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1440px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1440,
+            "top": 65,
+            "width": 1440,
+            "height": 13940.52,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1440px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 178,
+            "right": 1010,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "title": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "summary": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "authorBlock": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "tags": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "prose": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=1080&q=75"
+        },
+        "aside": {
+          "x": 1054,
+          "left": 1054,
+          "right": 1262,
+          "top": 113,
+          "width": 208,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true
+        },
+        "toc": {
+          "x": 1054,
+          "left": 1054,
+          "right": 1262,
+          "top": 113,
+          "width": 208,
+          "height": 788,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true,
+          "itemCount": 20,
+          "scrollHeight": 919,
+          "clientHeight": 788,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": 44,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "tocClick": {
+        "state": {
+          "activeHref": "#2-身份原则把标识和主键分开",
+          "activeText": "2. 身份原则：把「标识」和「主键」分开",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 2850
+        },
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 95.72,
+          "bottom": 129.7,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      },
+      "activeScreenshot": "toc-active-with-toc-1440.png",
+      "tocMiddle": {
+        "headingId": "细节二报废设备仍保留序号归属",
+        "headingText": "细节二：报废设备仍保留序号归属",
+        "state": {
+          "activeHref": "#细节二报废设备仍保留序号归属",
+          "activeText": "细节二：报废设备仍保留序号归属",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 6602
+        }
+      },
+      "tocLast": {
+        "headingId": "9-复盘业务标识什么时候可以做唯一键",
+        "headingText": "9. 复盘：业务标识什么时候可以做唯一键",
+        "state": {
+          "activeHref": "#9-复盘业务标识什么时候可以做唯一键",
+          "activeText": "9. 复盘：业务标识什么时候可以做唯一键",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 131,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 12141
+        }
+      }
+    },
+    {
+      "id": "no-toc@1920",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "screenshot": "viewport-no-toc-1920.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1920, clientWidth=1920"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":512,\"right\":1408,\"width\":896,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "宽屏无目录正文 850–950px",
+          "pass": true,
+          "detail": "width=896"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1920,
+        "docScrollWidth": 1920
+      },
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 3077,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 512,
+          "left": 512,
+          "right": 1408,
+          "top": 113,
+          "width": 896,
+          "height": 2461.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "896px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 512,
+          "right": 1408,
+          "width": 896
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 488,
+          "left": 488,
+          "right": 1432,
+          "top": 65,
+          "width": 944,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "944px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "488px",
+          "marginRight": "488px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1920,
+          "top": 65,
+          "width": 1920,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1920px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 488,
+            "left": 488,
+            "right": 1432,
+            "top": 65,
+            "width": 944,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "944px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "488px",
+            "marginRight": "488px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1920,
+            "top": 65,
+            "width": 1920,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1920px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1920,
+            "top": 65,
+            "width": 1920,
+            "height": 2557.7,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1920px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 512,
+            "right": 1408,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "title": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "summary": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "authorBlock": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "tags": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "prose": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=1080&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@1920",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "screenshot": "viewport-with-toc-1920.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1920, clientWidth=1920"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":418,\"right\":1250,\"width\":832,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "正文宽度落入目标区间",
+          "pass": true,
+          "detail": "width=832, target=800-850"
+        },
+        {
+          "label": "大屏显示目录",
+          "pass": true,
+          "detail": "toc.visible=true, width=1920"
+        },
+        {
+          "label": "双栏 Grid 生效且列宽为 832px + 208px",
+          "pass": true,
+          "detail": "display=grid, columns=832px 208px"
+        },
+        {
+          "label": "目录宽度 190–220px",
+          "pass": true,
+          "detail": "aside.width=208"
+        },
+        {
+          "label": "栏间距 40–48px",
+          "pass": true,
+          "detail": "tocGap=44, columnGap=44px"
+        },
+        {
+          "label": "点击目录链接后 hash 正确",
+          "pass": true,
+          "detail": "hash=2-身份原则把标识和主键分开, expected=2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "点击目录后目标标题未被粘性导航遮挡",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":95.72,\"bottom\":129.7,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "点击目录后目标项高亮",
+          "pass": true,
+          "detail": "active=#2-身份原则把标识和主键分开, expected=#2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "目录保持 sticky 吸顶",
+          "pass": true,
+          "detail": "position=sticky, navTop=96"
+        },
+        {
+          "label": "滚动后目录激活项跟随",
+          "pass": true,
+          "detail": "active=细节二：报废设备仍保留序号归属, expected=细节二：报废设备仍保留序号归属"
+        },
+        {
+          "label": "目录内部滚动容器仍可用",
+          "pass": true,
+          "detail": "overflow-y=auto, scrollHeight=919, clientHeight=919"
+        },
+        {
+          "label": "滚到末节时末项高亮且仍在目录可见区",
+          "pass": true,
+          "detail": "{\"activeHref\":\"#9-复盘业务标识什么时候可以做唯一键\",\"activeText\":\"9. 复盘：业务标识什么时候可以做唯一键\",\"activeVisibleInNav\":true,\"navTop\":96,\"navScrollTop\":0,\"navScrollHeight\":919,\"navClientHeight\":919,\"navOverflowY\":\"auto\",\"position\":\"sticky\",\"hash\":\"2-身份原则把标识和主键分开\",\"scrollY\":12141}"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1920,
+        "docScrollWidth": 1920
+      },
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 14460,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 418,
+          "left": 418,
+          "right": 1250,
+          "top": 113,
+          "width": 832,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "832px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": -126,
+        "groupBounds": {
+          "left": 418,
+          "right": 1502,
+          "width": 1084
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 394,
+          "left": 394,
+          "right": 1526,
+          "top": 65,
+          "width": 1132,
+          "height": 13940.52,
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "1132px",
+          "minWidth": "0px",
+          "widthStyle": "1132px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "394px",
+          "marginRight": "394px",
+          "gridTemplateColumns": "832px 208px",
+          "columnGap": "44px",
+          "justifyContent": "center",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1920,
+          "top": 65,
+          "width": 1920,
+          "height": 13940.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1920px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 394,
+            "left": 394,
+            "right": 1526,
+            "top": 65,
+            "width": 1132,
+            "height": 13940.52,
+            "display": "grid",
+            "position": "static",
+            "maxWidth": "1132px",
+            "minWidth": "0px",
+            "widthStyle": "1132px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "394px",
+            "marginRight": "394px",
+            "gridTemplateColumns": "832px 208px",
+            "columnGap": "44px",
+            "justifyContent": "center",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1920,
+            "top": 65,
+            "width": 1920,
+            "height": 13940.52,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1920px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1920,
+            "top": 65,
+            "width": 1920,
+            "height": 13940.52,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1920px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 418,
+            "right": 1250,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "title": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "summary": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "authorBlock": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "tags": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "prose": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=1080&q=75"
+        },
+        "aside": {
+          "x": 1294,
+          "left": 1294,
+          "right": 1502,
+          "top": 113,
+          "width": 208,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true
+        },
+        "toc": {
+          "x": 1294,
+          "left": 1294,
+          "right": 1502,
+          "top": 113,
+          "width": 208,
+          "height": 919,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true,
+          "itemCount": 20,
+          "scrollHeight": 919,
+          "clientHeight": 919,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": 44,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "tocClick": {
+        "state": {
+          "activeHref": "#2-身份原则把标识和主键分开",
+          "activeText": "2. 身份原则：把「标识」和「主键」分开",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 919,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 2850
+        },
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 95.72,
+          "bottom": 129.7,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      },
+      "activeScreenshot": "toc-active-with-toc-1920.png",
+      "tocMiddle": {
+        "headingId": "细节二报废设备仍保留序号归属",
+        "headingText": "细节二：报废设备仍保留序号归属",
+        "state": {
+          "activeHref": "#细节二报废设备仍保留序号归属",
+          "activeText": "细节二：报废设备仍保留序号归属",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 919,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 6602
+        }
+      },
+      "tocLast": {
+        "headingId": "9-复盘业务标识什么时候可以做唯一键",
+        "headingText": "9. 复盘：业务标识什么时候可以做唯一键",
+        "state": {
+          "activeHref": "#9-复盘业务标识什么时候可以做唯一键",
+          "activeText": "9. 复盘：业务标识什么时候可以做唯一键",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 919,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 12141
+        }
+      }
+    },
+    {
+      "id": "no-toc@1280",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "screenshot": "viewport-no-toc-1280.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1280, clientWidth=1280"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":192,\"right\":1088,\"width\":896,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "宽屏无目录正文 850–950px",
+          "pass": true,
+          "detail": "width=896"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280
+      },
+      "layout": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "scrollHeight": 3077,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 192,
+          "left": 192,
+          "right": 1088,
+          "top": 113,
+          "width": 896,
+          "height": 2461.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "896px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 192,
+          "right": 1088,
+          "width": 896
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 168,
+          "left": 168,
+          "right": 1112,
+          "top": 65,
+          "width": 944,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "944px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "168px",
+          "marginRight": "168px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1280,
+          "top": 65,
+          "width": 1280,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1280px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 168,
+            "left": 168,
+            "right": 1112,
+            "top": 65,
+            "width": 944,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "944px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "168px",
+            "marginRight": "168px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1280,
+            "top": 65,
+            "width": 1280,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1280px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1280,
+            "top": 65,
+            "width": 1280,
+            "height": 2557.7,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1280px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 192,
+            "right": 1088,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "title": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "summary": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "authorBlock": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "tags": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "prose": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=1080&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@1280",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "screenshot": "viewport-with-toc-1280.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1280, clientWidth=1280"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":98,\"right\":930,\"width\":832,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "正文宽度落入目标区间",
+          "pass": true,
+          "detail": "width=832, target=800-850"
+        },
+        {
+          "label": "大屏显示目录",
+          "pass": true,
+          "detail": "toc.visible=true, width=1280"
+        },
+        {
+          "label": "双栏 Grid 生效且列宽为 832px + 208px",
+          "pass": true,
+          "detail": "display=grid, columns=832px 208px"
+        },
+        {
+          "label": "目录宽度 190–220px",
+          "pass": true,
+          "detail": "aside.width=208"
+        },
+        {
+          "label": "栏间距 40–48px",
+          "pass": true,
+          "detail": "tocGap=44, columnGap=44px"
+        },
+        {
+          "label": "点击目录链接后 hash 正确",
+          "pass": true,
+          "detail": "hash=2-身份原则把标识和主键分开, expected=2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "点击目录后目标标题未被粘性导航遮挡",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":95.72,\"bottom\":129.7,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "点击目录后目标项高亮",
+          "pass": true,
+          "detail": "active=#2-身份原则把标识和主键分开, expected=#2-身份原则把标识和主键分开"
+        },
+        {
+          "label": "目录保持 sticky 吸顶",
+          "pass": true,
+          "detail": "position=sticky, navTop=96"
+        },
+        {
+          "label": "滚动后目录激活项跟随",
+          "pass": true,
+          "detail": "active=细节二：报废设备仍保留序号归属, expected=细节二：报废设备仍保留序号归属"
+        },
+        {
+          "label": "目录内部滚动容器仍可用",
+          "pass": true,
+          "detail": "overflow-y=auto, scrollHeight=919, clientHeight=788"
+        },
+        {
+          "label": "滚到末节时末项高亮且仍在目录可见区",
+          "pass": true,
+          "detail": "{\"activeHref\":\"#9-复盘业务标识什么时候可以做唯一键\",\"activeText\":\"9. 复盘：业务标识什么时候可以做唯一键\",\"activeVisibleInNav\":true,\"navTop\":96,\"navScrollTop\":131,\"navScrollHeight\":919,\"navClientHeight\":788,\"navOverflowY\":\"auto\",\"position\":\"sticky\",\"hash\":\"2-身份原则把标识和主键分开\",\"scrollY\":12141}"
+        },
+        {
+          "label": "长目录激活末项后自动滚入可见区",
+          "pass": true,
+          "detail": "scrollTop=131"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280
+      },
+      "layout": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "scrollHeight": 14460,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 98,
+          "left": 98,
+          "right": 930,
+          "top": 113,
+          "width": 832,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "832px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": -126,
+        "groupBounds": {
+          "left": 98,
+          "right": 1182,
+          "width": 1084
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 74,
+          "left": 74,
+          "right": 1206,
+          "top": 65,
+          "width": 1132,
+          "height": 13940.52,
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "1132px",
+          "minWidth": "0px",
+          "widthStyle": "1132px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "74px",
+          "marginRight": "74px",
+          "gridTemplateColumns": "832px 208px",
+          "columnGap": "44px",
+          "justifyContent": "center",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1280,
+          "top": 65,
+          "width": 1280,
+          "height": 13940.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1280px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 74,
+            "left": 74,
+            "right": 1206,
+            "top": 65,
+            "width": 1132,
+            "height": 13940.52,
+            "display": "grid",
+            "position": "static",
+            "maxWidth": "1132px",
+            "minWidth": "0px",
+            "widthStyle": "1132px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "74px",
+            "marginRight": "74px",
+            "gridTemplateColumns": "832px 208px",
+            "columnGap": "44px",
+            "justifyContent": "center",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1280,
+            "top": 65,
+            "width": 1280,
+            "height": 13940.52,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1280px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1280,
+            "top": 65,
+            "width": 1280,
+            "height": 13940.52,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1280px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 98,
+            "right": 930,
+            "width": 832,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "title": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "summary": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "authorBlock": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "tags": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          },
+          "prose": {
+            "width": 832,
+            "maxWidth": "none",
+            "widthStyle": "832px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=1080&q=75"
+        },
+        "aside": {
+          "x": 974,
+          "left": 974,
+          "right": 1182,
+          "top": 113,
+          "width": 208,
+          "height": 13844.52,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true
+        },
+        "toc": {
+          "x": 974,
+          "left": 974,
+          "right": 1182,
+          "top": 113,
+          "width": 208,
+          "height": 788,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "208px",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": true,
+          "itemCount": 20,
+          "scrollHeight": 919,
+          "clientHeight": 788,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": 44,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "tocClick": {
+        "state": {
+          "activeHref": "#2-身份原则把标识和主键分开",
+          "activeText": "2. 身份原则：把「标识」和「主键」分开",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 2850
+        },
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 95.72,
+          "bottom": 129.7,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      },
+      "tocMiddle": {
+        "headingId": "细节二报废设备仍保留序号归属",
+        "headingText": "细节二：报废设备仍保留序号归属",
+        "state": {
+          "activeHref": "#细节二报废设备仍保留序号归属",
+          "activeText": "细节二：报废设备仍保留序号归属",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 0,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 6602
+        }
+      },
+      "tocLast": {
+        "headingId": "9-复盘业务标识什么时候可以做唯一键",
+        "headingText": "9. 复盘：业务标识什么时候可以做唯一键",
+        "state": {
+          "activeHref": "#9-复盘业务标识什么时候可以做唯一键",
+          "activeText": "9. 复盘：业务标识什么时候可以做唯一键",
+          "activeVisibleInNav": true,
+          "navTop": 96,
+          "navScrollTop": 131,
+          "navScrollHeight": 919,
+          "navClientHeight": 788,
+          "navOverflowY": "auto",
+          "position": "sticky",
+          "hash": "2-身份原则把标识和主键分开",
+          "scrollY": 12141
+        }
+      }
+    },
+    {
+      "id": "no-toc@1024",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "screenshot": "viewport-no-toc-1024.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1024, clientWidth=1024"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "宽屏无目录正文 850–950px",
+          "pass": true,
+          "detail": "width=896"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1024,
+        "docScrollWidth": 1024
+      },
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1024,
+          "scrollWidth": 1024,
+          "scrollHeight": 3077,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 64,
+          "left": 64,
+          "right": 960,
+          "top": 113,
+          "width": 896,
+          "height": 2461.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "896px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 64,
+          "right": 960,
+          "width": 896
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 40,
+          "left": 40,
+          "right": 984,
+          "top": 65,
+          "width": 944,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "944px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "40px",
+          "marginRight": "40px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1024,
+          "top": 65,
+          "width": 1024,
+          "height": 2557.7,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1024px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 40,
+            "left": 40,
+            "right": 984,
+            "top": 65,
+            "width": 944,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "944px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "40px",
+            "marginRight": "40px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1024,
+            "top": 65,
+            "width": 1024,
+            "height": 2557.7,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1024px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1024,
+            "top": 65,
+            "width": 1024,
+            "height": 2557.7,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1024px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "title": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "summary": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "authorBlock": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "tags": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "prose": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=1080&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@1024",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "screenshot": "viewport-with-toc-1024.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=1024, clientWidth=1024"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":64,\"right\":960,\"width\":896,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "正文宽度落入目标区间",
+          "pass": true,
+          "detail": "width=896, target=850-950"
+        },
+        {
+          "label": "窄屏隐藏目录、让正文占满单栏",
+          "pass": true,
+          "detail": "toc.visible=false, width=1024"
+        },
+        {
+          "label": "双栏 Grid 关闭，单栏不生成任何列轨道",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "1024 档正文保持 850–950px",
+          "pass": true,
+          "detail": "article.width=896"
+        },
+        {
+          "label": "隐藏目录时原生锚点仍定位到标题并避开导航",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":95.94,\"bottom\":129.92,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 1024,
+        "docScrollWidth": 1024
+      },
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1024,
+          "scrollWidth": 1024,
+          "scrollHeight": 14167,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 64,
+          "left": 64,
+          "right": 960,
+          "top": 113,
+          "width": 896,
+          "height": 13552.17,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "896px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 64,
+          "right": 960,
+          "width": 896
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 40,
+          "left": 40,
+          "right": 984,
+          "top": 65,
+          "width": 944,
+          "height": 13648.17,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "944px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "40px",
+          "marginRight": "40px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 1024,
+          "top": 65,
+          "width": 1024,
+          "height": 13648.17,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "1024px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 40,
+            "left": 40,
+            "right": 984,
+            "top": 65,
+            "width": 944,
+            "height": 13648.17,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "944px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "40px",
+            "marginRight": "40px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 1024,
+            "top": 65,
+            "width": 1024,
+            "height": 13648.17,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1024px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 1024,
+            "top": 65,
+            "width": 1024,
+            "height": 13648.17,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "1024px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 64,
+            "right": 960,
+            "width": 896,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "title": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "summary": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "authorBlock": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "tags": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          },
+          "prose": {
+            "width": 896,
+            "maxWidth": "none",
+            "widthStyle": "896px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=1080&q=75"
+        },
+        "aside": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "none",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false
+        },
+        "toc": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false,
+          "itemCount": 20,
+          "scrollHeight": 0,
+          "clientHeight": 0,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": null,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "anchorWithoutToc": {
+        "id": "2-身份原则把标识和主键分开",
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 95.94,
+          "bottom": 129.92,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      }
+    },
+    {
+      "id": "no-toc@768",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "screenshot": "viewport-no-toc-768.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=768, clientWidth=768"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "平板/手机正文随视口流式收窄，仅保留 24px 页边距",
+          "pass": true,
+          "detail": "article.width=720, expected=720"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 768,
+        "docScrollWidth": 768
+      },
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "document": {
+          "clientWidth": 768,
+          "scrollWidth": 768,
+          "scrollHeight": 3197,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 24,
+          "left": 24,
+          "right": 744,
+          "top": 113,
+          "width": 720,
+          "height": 2399.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "720px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 24,
+          "right": 744,
+          "width": 720
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 0,
+          "left": 0,
+          "right": 768,
+          "top": 65,
+          "width": 768,
+          "height": 2495.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "768px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 768,
+          "top": 65,
+          "width": 768,
+          "height": 2495.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "768px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 2495.91,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "768px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 2495.91,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "768px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 2495.91,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "768px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "title": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "summary": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "authorBlock": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "tags": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "prose": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=750&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@768",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "screenshot": "viewport-with-toc-768.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=768, clientWidth=768"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":24,\"right\":744,\"width\":720,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "窄屏隐藏目录、让正文占满单栏",
+          "pass": true,
+          "detail": "toc.visible=false, width=768"
+        },
+        {
+          "label": "双栏 Grid 关闭，单栏不生成任何列轨道",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "平板/手机正文随视口流式收窄，仅保留 24px 页边距",
+          "pass": true,
+          "detail": "article.width=720, expected=720"
+        },
+        {
+          "label": "隐藏目录时原生锚点仍定位到标题并避开导航",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":96.19,\"bottom\":130.17,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 768,
+        "docScrollWidth": 768
+      },
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "document": {
+          "clientWidth": 768,
+          "scrollWidth": 768,
+          "scrollHeight": 15038,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 24,
+          "left": 24,
+          "right": 744,
+          "top": 113,
+          "width": 720,
+          "height": 14241.33,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "720px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 24,
+          "right": 744,
+          "width": 720
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 0,
+          "left": 0,
+          "right": 768,
+          "top": 65,
+          "width": 768,
+          "height": 14337.33,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "768px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 768,
+          "top": 65,
+          "width": 768,
+          "height": 14337.33,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "768px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 14337.33,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "768px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 14337.33,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "768px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 768,
+            "top": 65,
+            "width": 768,
+            "height": 14337.33,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "768px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 24,
+            "right": 744,
+            "width": 720,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "title": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "summary": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "authorBlock": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "tags": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          },
+          "prose": {
+            "width": 720,
+            "maxWidth": "none",
+            "widthStyle": "720px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=750&q=75"
+        },
+        "aside": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "none",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false
+        },
+        "toc": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false,
+          "itemCount": 20,
+          "scrollHeight": 0,
+          "clientHeight": 0,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": null,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "anchorWithoutToc": {
+        "id": "2-身份原则把标识和主键分开",
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 96.19,
+          "bottom": 130.17,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      }
+    },
+    {
+      "id": "no-toc@390",
+      "post": {
+        "key": "no-toc",
+        "slug": "13-ineffable-pensive",
+        "hasToc": false
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "viewport-no-toc-390.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=390, clientWidth=390"
+        },
+        {
+          "label": "无目录：不渲染任何目录节点或占位 aside",
+          "pass": true,
+          "detail": "aside=false, toc=false"
+        },
+        {
+          "label": "无目录：独立单栏而非 Grid",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "无目录：正文水平居中",
+          "pass": true,
+          "detail": "centerDelta=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "平板/手机正文随视口流式收窄，仅保留 24px 页边距",
+          "pass": true,
+          "detail": "article.width=342, expected=342"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 390,
+        "docScrollWidth": 390
+      },
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document": {
+          "clientWidth": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 3816,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 24,
+          "left": 24,
+          "right": 366,
+          "top": 113,
+          "width": 342,
+          "height": 2842.27,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "342px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 24,
+          "right": 366,
+          "width": 342
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 0,
+          "left": 0,
+          "right": 390,
+          "top": 65,
+          "width": 390,
+          "height": 2938.27,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "390px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 390,
+          "top": 65,
+          "width": 390,
+          "height": 2938.27,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "390px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 2938.27,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "390px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 2938.27,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "390px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 2938.27,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "390px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "title": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "summary": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "authorBlock": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "tags": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "prose": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F202612%2F05%2F6b136fb92bfc1.jpg&w=384&q=75"
+        },
+        "aside": null,
+        "toc": null,
+        "tocGap": null,
+        "headingCount": 0,
+        "headings": []
+      }
+    },
+    {
+      "id": "with-toc@390",
+      "post": {
+        "key": "with-toc",
+        "slug": "06-identity-not-number",
+        "hasToc": true
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "viewport-with-toc-390.png",
+      "consoleErrors": [
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "console.error: Permissions policy violation: unload is not allowed in this document.",
+        "console.error: Permissions policy violation: unload is not allowed in this document."
+      ],
+      "checks": [
+        {
+          "label": "HTTP 200",
+          "pass": true,
+          "detail": "200"
+        },
+        {
+          "label": "页面无横向溢出",
+          "pass": true,
+          "detail": "scrollWidth=390, clientWidth=390"
+        },
+        {
+          "label": "正文列与整组水平居中",
+          "pass": true,
+          "detail": "整组中心偏差=0px"
+        },
+        {
+          "label": "封面/标题/摘要/作者/标签/正文左缘与宽度一致",
+          "pass": true,
+          "detail": "{\"cover\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"header\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"title\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"summary\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"authorBlock\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"tags\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0},\"prose\":{\"left\":24,\"right\":366,\"width\":342,\"leftDelta\":0,\"widthDelta\":0}}"
+        },
+        {
+          "label": "Markdown 内层没有额外 max-width 限制",
+          "pass": true,
+          "detail": "prose.maxWidth=none"
+        },
+        {
+          "label": "封面 sizes 与实际栏宽同步",
+          "pass": true,
+          "detail": "sizes=(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)"
+        },
+        {
+          "label": "窄屏隐藏目录、让正文占满单栏",
+          "pass": true,
+          "detail": "toc.visible=false, width=390"
+        },
+        {
+          "label": "双栏 Grid 关闭，单栏不生成任何列轨道",
+          "pass": true,
+          "detail": "display=block, columns=none"
+        },
+        {
+          "label": "平板/手机正文随视口流式收窄，仅保留 24px 页边距",
+          "pass": true,
+          "detail": "article.width=342, expected=342"
+        },
+        {
+          "label": "隐藏目录时原生锚点仍定位到标题并避开导航",
+          "pass": true,
+          "detail": "{\"id\":\"2-身份原则把标识和主键分开\",\"top\":95.75,\"bottom\":163.72,\"visibleBelowNavbar\":true,\"inViewport\":true}"
+        },
+        {
+          "label": "页面无未捕获运行时异常",
+          "pass": true,
+          "detail": "pageerror=0"
+        }
+      ],
+      "httpStatus": 200,
+      "topState": {
+        "scrollY": 0,
+        "docClientWidth": 390,
+        "docScrollWidth": 390
+      },
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document": {
+          "clientWidth": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 20352,
+          "horizontalOverflow": false
+        },
+        "article": {
+          "x": 24,
+          "left": 24,
+          "right": 366,
+          "top": 113,
+          "width": 342,
+          "height": 19378.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "342px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "articleCenterDelta": 0,
+        "groupBounds": {
+          "left": 24,
+          "right": 366,
+          "width": 342
+        },
+        "groupCenterDelta": 0,
+        "articleParent": {
+          "x": 0,
+          "left": 0,
+          "right": 390,
+          "top": 65,
+          "width": 390,
+          "height": 19474.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "944px",
+          "minWidth": "0px",
+          "widthStyle": "390px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "outerContainer": {
+          "x": 0,
+          "left": 0,
+          "right": 390,
+          "top": 65,
+          "width": 390,
+          "height": 19474.91,
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "auto",
+          "widthStyle": "390px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible"
+        },
+        "ancestors": [
+          {
+            "tag": "div",
+            "className": "mx-auto w-full max-w-[59rem] px-6 py-12 xl:grid xl:max-w-[70.75rem] xl:grid-cols-[minmax(0,52rem)_13rem] xl:justify-center xl:gap-x-11",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 19474.91,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "944px",
+            "minWidth": "0px",
+            "widthStyle": "390px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "main",
+            "className": "",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 19474.91,
+            "display": "block",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "390px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          },
+          {
+            "tag": "div",
+            "className": "flex flex-1 flex-col",
+            "x": 0,
+            "left": 0,
+            "right": 390,
+            "top": 65,
+            "width": 390,
+            "height": 19474.91,
+            "display": "flex",
+            "position": "static",
+            "maxWidth": "none",
+            "minWidth": "auto",
+            "widthStyle": "390px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "gridTemplateColumns": "none",
+            "columnGap": "normal",
+            "justifyContent": "normal",
+            "overflowX": "visible",
+            "overflowWrap": "normal",
+            "visibility": "visible"
+          }
+        ],
+        "alignment": {
+          "cover": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "header": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "title": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "summary": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "authorBlock": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "tags": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          },
+          "prose": {
+            "left": 24,
+            "right": 366,
+            "width": 342,
+            "leftDelta": 0,
+            "widthDelta": 0
+          }
+        },
+        "allAligned": true,
+        "constraints": {
+          "cover": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "title": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "summary": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "authorBlock": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "tags": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          },
+          "prose": {
+            "width": 342,
+            "maxWidth": "none",
+            "widthStyle": "342px"
+          }
+        },
+        "coverImage": {
+          "sizes": "(min-width: 1280px) 832px, (min-width: 944px) 896px, calc(100vw - 48px)",
+          "currentSrc": "http://127.0.0.1:3000/_next/image?url=https%3A%2F%2Fbee-reg-ab.imagency.cn%2Fmr%2F6319%2F26%2F8e7ff4b6e049b35e2fe956090e74d709.jpg&w=384&q=75"
+        },
+        "aside": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "none",
+          "position": "static",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "visible",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false
+        },
+        "toc": {
+          "x": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "minWidth": "0px",
+          "widthStyle": "auto",
+          "paddingLeft": "0px",
+          "paddingRight": "8px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "gridTemplateColumns": "none",
+          "columnGap": "normal",
+          "justifyContent": "normal",
+          "overflowX": "auto",
+          "overflowWrap": "normal",
+          "visibility": "visible",
+          "visible": false,
+          "itemCount": 20,
+          "scrollHeight": 0,
+          "clientHeight": 0,
+          "overflowY": "auto",
+          "items": [
+            {
+              "href": "#0-我做的第一件事是给编号加了唯一索引",
+              "text": "0. 我做的第一件事，是给编号加了唯一索引"
+            },
+            {
+              "href": "#1-打脸一个-670-台的设备块",
+              "text": "1. 打脸：一个 670 台的设备块"
+            },
+            {
+              "href": "#2-身份原则把标识和主键分开",
+              "text": "2. 身份原则：把「标识」和「主键」分开"
+            },
+            {
+              "href": "#3-迁移v003-只做了两件事",
+              "text": "3. 迁移：V003 只做了两件事"
+            },
+            {
+              "href": "#4-显示编号为什么必须由后端算",
+              "text": "4. 显示编号：为什么必须由后端算"
+            },
+            {
+              "href": "#关键决定后端计算下发前端禁止拼接",
+              "text": "关键决定：后端计算下发，前端禁止拼接"
+            },
+            {
+              "href": "#5-三个容易漏掉的细节",
+              "text": "5. 三个容易漏掉的细节"
+            },
+            {
+              "href": "#细节一分组键必须显式包含名称与型号",
+              "text": "细节一：分组键必须显式包含名称与型号"
+            },
+            {
+              "href": "#细节二报废设备仍保留序号归属",
+              "text": "细节二：报废设备仍保留序号归属"
+            },
+            {
+              "href": "#细节三重算要只写变化行--单事务",
+              "text": "细节三：重算要\"只写变化行 + 单事务\""
+            },
+            {
+              "href": "#6-连锁后果一搜索必须能剥掉-n",
+              "text": "6. 连锁后果一：搜索必须能剥掉 `（n）`"
+            },
+            {
+              "href": "#7-连锁后果二列表搜得到导出却是空表",
+              "text": "7. 连锁后果二：列表搜得到，导出却是空表"
+            },
+            {
+              "href": "#现象",
+              "text": "现象"
+            },
+            {
+              "href": "#根因",
+              "text": "根因"
+            },
+            {
+              "href": "#修复把共用变成编译期约束",
+              "text": "修复：把\"共用\"变成编译期约束"
+            },
+            {
+              "href": "#8-连锁后果三既然编号不是身份历史就必须靠-id",
+              "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id"
+            },
+            {
+              "href": "#要求一历史记录必须冗余当时的名称",
+              "text": "要求一：历史记录必须冗余\"当时的名称\""
+            },
+            {
+              "href": "#要求二状态与历史必须同一事务",
+              "text": "要求二：状态与历史必须同一事务"
+            },
+            {
+              "href": "#一条配套规则编号不可修改",
+              "text": "一条配套规则：编号不可修改"
+            },
+            {
+              "href": "#9-复盘业务标识什么时候可以做唯一键",
+              "text": "9. 复盘：业务标识什么时候可以做唯一键"
+            }
+          ]
+        },
+        "tocGap": null,
+        "headingCount": 22,
+        "headings": [
+          {
+            "id": "编号不是身份我删掉了亲手建的那个唯一索引",
+            "text": "编号不是身份：我删掉了亲手建的那个唯一索引",
+            "level": 1
+          },
+          {
+            "id": "0-我做的第一件事是给编号加了唯一索引",
+            "text": "0. 我做的第一件事，是给编号加了唯一索引",
+            "level": 2
+          },
+          {
+            "id": "1-打脸一个-670-台的设备块",
+            "text": "1. 打脸：一个 670 台的设备块",
+            "level": 2
+          },
+          {
+            "id": "2-身份原则把标识和主键分开",
+            "text": "2. 身份原则：把「标识」和「主键」分开",
+            "level": 2
+          },
+          {
+            "id": "3-迁移v003-只做了两件事",
+            "text": "3. 迁移：V003 只做了两件事",
+            "level": 2
+          },
+          {
+            "id": "4-显示编号为什么必须由后端算",
+            "text": "4. 显示编号：为什么必须由后端算",
+            "level": 2
+          },
+          {
+            "id": "关键决定后端计算下发前端禁止拼接",
+            "text": "关键决定：后端计算下发，前端禁止拼接",
+            "level": 3
+          },
+          {
+            "id": "5-三个容易漏掉的细节",
+            "text": "5. 三个容易漏掉的细节",
+            "level": 2
+          },
+          {
+            "id": "细节一分组键必须显式包含名称与型号",
+            "text": "细节一：分组键必须显式包含名称与型号",
+            "level": 3
+          },
+          {
+            "id": "细节二报废设备仍保留序号归属",
+            "text": "细节二：报废设备仍保留序号归属",
+            "level": 3
+          },
+          {
+            "id": "细节三重算要只写变化行--单事务",
+            "text": "细节三：重算要\"只写变化行 + 单事务\"",
+            "level": 3
+          },
+          {
+            "id": "6-连锁后果一搜索必须能剥掉-n",
+            "text": "6. 连锁后果一：搜索必须能剥掉 （n）",
+            "level": 2
+          },
+          {
+            "id": "7-连锁后果二列表搜得到导出却是空表",
+            "text": "7. 连锁后果二：列表搜得到，导出却是空表",
+            "level": 2
+          },
+          {
+            "id": "现象",
+            "text": "现象",
+            "level": 3
+          },
+          {
+            "id": "根因",
+            "text": "根因",
+            "level": 3
+          },
+          {
+            "id": "修复把共用变成编译期约束",
+            "text": "修复：把\"共用\"变成编译期约束",
+            "level": 3
+          },
+          {
+            "id": "8-连锁后果三既然编号不是身份历史就必须靠-id",
+            "text": "8. 连锁后果三：既然编号不是身份，历史就必须靠 id",
+            "level": 2
+          },
+          {
+            "id": "要求一历史记录必须冗余当时的名称",
+            "text": "要求一：历史记录必须冗余\"当时的名称\"",
+            "level": 3
+          },
+          {
+            "id": "要求二状态与历史必须同一事务",
+            "text": "要求二：状态与历史必须同一事务",
+            "level": 3
+          },
+          {
+            "id": "一条配套规则编号不可修改",
+            "text": "一条配套规则：编号不可修改",
+            "level": 3
+          },
+          {
+            "id": "9-复盘业务标识什么时候可以做唯一键",
+            "text": "9. 复盘：业务标识什么时候可以做唯一键",
+            "level": 2
+          },
+          {
+            "id": "knowledge-relations-heading",
+            "text": "Knowledge Relations",
+            "level": 2
+          }
+        ]
+      },
+      "anchorWithoutToc": {
+        "id": "2-身份原则把标识和主键分开",
+        "heading": {
+          "id": "2-身份原则把标识和主键分开",
+          "top": 95.75,
+          "bottom": 163.72,
+          "visibleBelowNavbar": true,
+          "inViewport": true
+        }
+      }
+    }
+  ],
+  "failures": []
+}

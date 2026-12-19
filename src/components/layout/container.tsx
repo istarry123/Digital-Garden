@@ -8,8 +8,11 @@ import type { ElementType, ReactNode } from "react";
  *
  *   prose   44rem   阅读型页面：文本列、正文、时间线
  *   list    68rem   列表型页面与导航/页脚
+ *   reading 62rem   阅读型长页：时间线
  *   wide    80rem   宽视图：知识图谱
- *   reading 62rem   文章详情：正文列 + 目录侧栏作为一个整体
+ *
+ * 文章详情页按有无目录切换单栏/双栏，宽度由 ArticleLayout 单独负责，
+ * 不再套用 reading 的固定上限。
  */
 const WIDTHS = {
   prose: "max-w-[44rem]",

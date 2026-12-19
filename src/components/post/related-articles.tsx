@@ -13,7 +13,7 @@ export function RelatedArticles({ posts }: { posts: Post[] }) {
         {relatedArticles.heading}
       </h2>
 
-      {/* 正文列只有 44rem，两栏才放得下日期/时长/标签；三栏会把卡片压到 215px 造成折行 */}
+      {/* 两栏能容纳日期/时长/标签；三栏在较窄的正文列里会把卡片压得过窄并造成折行 */}
       <div className="grid gap-4 sm:grid-cols-2">
         {posts.map((post) => (
           // prefetch={false}：相关文章位于正文底部，默认预取会在滚动到这里时
